@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="details-page">
+
+<!-- 🔹 Header -->
+<div class="header">
+    <h2>Silicon University</h2>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+</div>
+
+<div class="container">
+
+    <h2>Employee Verification</h2>
+    <p class="subtitle">Security scan in progress...</p>
+
+    <!-- FORM -->
+    <form onsubmit="submitDetails(event)" id="formBox">
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Employee ID" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Department" required>
+
+        <button type="submit">Start Security Scan</button>
+    </form>
+
+    <!-- 🔹 SCANNING UI -->
+    <div id="scanBox" style="display:none;">
+        <p id="scanText">Initializing scan...</p>
+
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result" class="result-box">
+
+        <h3>Security Assessment Report ✅</h3>
+
+        <p><b>User:</b> <span id="user"></span></p>
+        <p><b>IP Address:</b> <span id="ip">Loading...</span></p>
+        <p><b>Browser:</b> <span id="browser"></span></p>
+        <p><b>Platform:</b> <span id="platform"></span></p>
+
+        <p><b>Operating System:</b> <span id="os"></span></p>
+        <p><b>Network Type:</b> <span id="network"></span></p>
+        <p><b>Screen Resolution:</b> <span id="screen"></span></p>
+        <p><b>Login Time:</b> <span id="time"></span></p>
+
+        <p><b>Device Status:</b> <span id="deviceStatus"></span></p>
+        <p><b>Connection Security:</b> <span id="security"></span></p>
+        <p><b>Risk Level:</b> <span id="risk"></span></p>
+
+        <p class="secure"><b>Status: SECURE 🔒</b></p>
+
+        <p class="thanks">
+            Thank you. Security assessment completed successfully.  
+            You can log out now.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

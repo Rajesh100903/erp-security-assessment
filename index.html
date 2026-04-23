@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Silicon University - Security Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page"></body>
+
+<!-- 🔹 Background Slider -->
+<div class="slider">
+    <img src="1.jpg" class="slide active">
+    <img src="2.jpg" class="slide">
+    <img src="3.jpg" class="slide">
+    <img src="4.jpg" class="slide">
+    <img src="5.jpg" class="slide">
+</div>
+
+<!-- 🔹 Overlay -->
+<div class="overlay"></div>
+
+<!-- 🔹 Login Box -->
+<div class="container">
+    <h1>Silicon University</h1>
+    <p>Employee Security Assessment Portal</p>
+
+    <form onsubmit="login(event)">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
